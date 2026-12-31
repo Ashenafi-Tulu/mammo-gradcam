@@ -1,0 +1,18 @@
+# NEVER commit images, patient data or trained weights
+data/*
+!data/README.md
+results/*
+!results/.gitkeep
+*.pth
+*.pt
+*.dcm
+*.png
+*.jpg
+*.jpeg
+*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
