@@ -1,5 +1,4 @@
-"""Create a tiny FAKE dataset in the CBIS-DDSM (Kaggle JPEG) layout plus a fake local set,
-so every script can be tested in minutes on a laptop CPU. No real patient data.
+"""Create a tiny FAKE dataset in the CBIS-DDSM (Kaggle JPEG) layout so every script can be tested in minutes on a laptop CPU. No real patient data.
 
     python -m tests.make_synthetic --out /tmp/synth
 """
@@ -39,11 +38,6 @@ def main():
             pd.DataFrame(rows).to_csv(f"{root}/csv/{kind}_case_description_{split}_set.csv", index=False)
     pd.DataFrame(info).to_csv(f"{root}/csv/dicom_info.csv", index=False)
 
-    loc = os.path.abspath(os.path.join(a.out, "local_raw")); os.makedirs(loc, exist_ok=True); rows = []
-    for i in range(60):
-        img, _ = fake(i % 2); p = f"{loc}/{i}.png"; cv2.imwrite(p, img)
-        rows.append(dict(patient_id=f"L{i // 2}", image_path=p, label=i % 2, laterality="L"))
-    pd.DataFrame(rows).to_csv(os.path.join(a.out, "local_raw.csv"), index=False)
     print(f"fake data written to {a.out}")
 
 

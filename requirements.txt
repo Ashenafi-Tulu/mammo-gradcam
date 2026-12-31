@@ -7,5 +7,4 @@ scipy
 opencv-python-headless
 matplotlib
 tqdm
-streamlit>=1.30
-pydicom   # only needed to upload DICOM files in the app
+

@@ -1,4 +1,4 @@
-"""Evaluation (proposal §3.4): AUC + 1,000-sample bootstrap 95% CI, Youden J threshold,
+"""Evaluation: AUC + 1,000-sample bootstrap 95% CI, Youden J threshold,
 confusion-matrix metrics, paired bootstrap test."""
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Image preprocessing (proposal §3.4).
+"""Image preprocessing.
 
 Every image: 8-bit grayscale -> trim edges (scanner labels) -> [full mammograms: breast
 segmentation + crop] -> right breasts flipped -> CLAHE -> pad to square -> resize 512x512.

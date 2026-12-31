@@ -1,4 +1,4 @@
-"""Datasets, augmentation and patient-level splits (proposal §3.4)."""
+"""Datasets, augmentation and patient-level splits."""
 from __future__ import annotations
 
 import cv2
@@ -46,7 +46,7 @@ def patient_subset(df: pd.DataFrame, frac: float, seed: int):
 
 # ---------------------------------------------------------------- augmentation
 def augment(img: np.ndarray, rng: np.random.Generator) -> np.ndarray:
-    """Random flips, rotation, zoom, brightness and contrast (proposal §3.4)."""
+    """Random flips, rotation, zoom, brightness and contrast."""
     h, w = img.shape
     if rng.random() < 0.5:
         img = cv2.flip(img, 0)

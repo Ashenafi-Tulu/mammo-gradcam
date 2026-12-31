@@ -1,4 +1,4 @@
-"""ImageNet-pretrained CNNs with a new single-sigmoid head; two-stage fine-tuning (proposal §3.4)."""
+"""ImageNet-pretrained CNNs with a new single-sigmoid head; two-stage fine-tuning."""
 from __future__ import annotations
 
 import torch.nn as nn

@@ -1,4 +1,4 @@
-"""Grad-CAM (Selvaraju et al., 2017) and objective evaluation against expert lesion outlines (RQ3)."""
+"""Grad-CAM (Selvaraju et al., 2017) and objective evaluation against expert lesion outlines."""
 from __future__ import annotations
 
 import cv2

@@ -1,6 +1,6 @@
 """Default hyper-parameters. Override from the command line with --set key=value."""
 DEFAULTS = dict(
-    size=512,          # input resolution (proposal: 512x512)
+    size=512,          # input resolution
     batch_size=16,
     epochs_head=5, lr_head=1e-3,     # stage 1
     epochs_ft=20, lr_ft=1e-5,        # stage 2 (small learning rate)

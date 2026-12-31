@@ -14,12 +14,3 @@ data/cbis-ddsm/
 ```
 
 Then: `python -m src.prepare_cbis --root data/cbis-ddsm --out data/cbis_cache`
-
-## 2. Ethiopian local data (CONFIDENTIAL)
-Only after ethics approval and data-sharing agreement. Only on the approved secure computer.
-Never copy to GitHub, Google Drive, email or any cloud service.
-
-Make a CSV with columns: `patient_id, image_path, label (0 benign/normal, 1 malignant), laterality (L/R)`
-using pseudonymised IDs only, then:
-
-`python -m src.prepare_local --csv local_list.csv --out data/local_cache`
